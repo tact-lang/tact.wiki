@@ -2,9 +2,9 @@
 
 Extensions are installed in a per user extensions folder. Depending on your platform, the location is in the following folder:
 
-• Windows: `%USERPROFILE%\.vscode\extensions`
-• macOS: `~/.vscode/extensions`
-• Linux: `~/.vscode/extensions`
+* Windows: `%USERPROFILE%\.vscode\extensions`
+* macOS: `~/.vscode/extensions`
+* Linux: `~/.vscode/extensions`
 
 ([from this page](https://code.visualstudio.com/docs/editor/extension-marketplace#_where-are-extensions-installed))
 
