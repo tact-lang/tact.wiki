@@ -6,7 +6,7 @@ Extensions are installed in a per user extensions folder. Depending on your plat
 * macOS: `~/.vscode/extensions`
 * Linux: `~/.vscode/extensions`
 
-([from this page](https://code.visualstudio.com/docs/editor/extension-marketplace#_where-are-extensions-installed))
+([originally described here](https://code.visualstudio.com/docs/editor/extension-marketplace#_where-are-extensions-installed))
 
 Simplest way to reach that folder without going to terminal is via Command Palette in VSCode (<kbd>Ctrl/Cmd</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd>), then typing **Open Extensions Folder**.
 
