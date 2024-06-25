@@ -24,7 +24,7 @@ To get continuous updates of the said syntax, one may symlink one of those files
 ```shell
 # Note, that -1.3.0 version suffix may be different in your case, releases happen :)
 ln -s \
-      ~/.vscode/extensions/konvik.tact-lang-vscode-1.3.0/syntaxes/tact.json \
-      /place/of/local/tact-vscode/syntaxes/tact.json
+      ~/.vscode/extensions/konvik.tact-lang-vscode-1.3.0/syntaxes/tact.json \  # link you're making
+      /place/of/local/tact-vscode/syntaxes/tact.json                           # source file to link to
 ```
 
