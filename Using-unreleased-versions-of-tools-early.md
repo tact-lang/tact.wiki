@@ -1,5 +1,7 @@
 ## VS Code
 
+### Updating the Tact grammar
+
 Extensions are installed in a per user extensions folder. Depending on your platform, the location is in the following folder:
 
 * Windows: `%USERPROFILE%\.vscode\extensions`
