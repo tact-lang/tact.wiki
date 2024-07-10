@@ -1,3 +1,32 @@
+## `next` versions of Tact with Blueprint
+
+Dev versions of Tact are published with the `next` tag on npm.
+
+### `npm` package manager
+
+If you are using Yarn, the following instructions won't work because Yarn ignores NPM's `overrides` field in `package.json`.
+Here is a shell script demonstrating how one can override the Tact version Blueprint uses:
+
+```shell
+npm create ton -y -- TestTactFromNext --type tact-empty --contractName Test
+cd TestTactFromNext
+rm -rf node_modules package-lock.json
+cat <<< $(jq '. += { "overrides": { "@ton/blueprint": { "@tact-lang/compiler": "next" } } }' package.json) > package.json
+npm install
+echo 'import "@stdlib/deploy"; contract Test with Deployable { get fun foo(): Address { return newAddress(0,0) } }' > contracts/test.tact
+npx blueprint build && npx blueprint test
+npx tact --version   # should output something like 1.4.0-dev.20240710
+```
+
+To make sure everything work, make sure you don't have a local version of Tact linked or globally installed:
+
+```shell
+cd /local/path/to/tact/repo
+yarn unlink # or something like that for NPM
+
+npm uninstall -g @tact-lang/compiler
+```
+
 ## VS Code
 
 ### Extensions folder
