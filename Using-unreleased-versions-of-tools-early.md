@@ -18,7 +18,7 @@ npx blueprint build && npx blueprint test
 npx tact --version   # should output something like 1.4.0-dev.20240710
 ```
 
-To make sure everything work, make sure you don't have a local version of Tact linked or globally installed:
+To make sure everything works, make sure you don't have a local version of Tact linked or globally installed:
 
 ```shell
 cd /local/path/to/tact/repo
