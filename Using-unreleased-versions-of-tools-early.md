@@ -2,10 +2,37 @@
 
 Dev versions of Tact are published with the `next` tag on npm.
 
-### `npm` package manager
+To make sure everything works, make sure you don't have a local version of Tact linked or globally installed:
 
-If you are using Yarn, the following instructions won't work because Yarn ignores NPM's `overrides` field in `package.json`.
-Here is a shell script demonstrating how one can override the Tact version Blueprint uses:
+```shell
+cd /local/path/to/tact/repo
+yarn unlink # or something like that for NPM
+
+npm uninstall -g @tact-lang/compiler
+```
+
+We provide instructions for `npm` and `yarn` below. The instructions are in the form of shell scripts, so you can copy-paste the steps and reproduce those in your setting. Note that those are incompatible, because the ways of overriding dependencies for the two package managers are different and also, `npm` supports using tags like `next` for specifying overrides, but `yarn` does not do it.
+
+### `yarn` package manager
+
+```shell
+yarn create ton -y -- TestTactFromNext --type tact-empty --contractName Test
+cd TestTactFromNext
+rm -rf node_modules yarn.lock
+cat <<< $(jq '. += { "resolutions": { "@tact-lang/compiler": "1.4.0-dev.20240710" } }' package.json) > package.json
+yarn install
+echo 'import "@stdlib/deploy"; contract Test with Deployable { get fun foo(): Address { return newAddress(0,0) } }' > contracts/test.tact
+yarn blueprint build && yarn blueprint test
+yarn tact --version
+```
+
+To learn the current `next` release version used in the above, i.e. `1.4.0-dev.20240710`, you can use the following shell command:
+
+```shell
+yarn info @tact-lang/compiler --json | jq '.data."dist-tags".next'
+```
+
+### `npm` package manager
 
 ```shell
 npm create ton -y -- TestTactFromNext --type tact-empty --contractName Test
@@ -16,15 +43,6 @@ npm install
 echo 'import "@stdlib/deploy"; contract Test with Deployable { get fun foo(): Address { return newAddress(0,0) } }' > contracts/test.tact
 npx blueprint build && npx blueprint test
 npx tact --version   # should output something like 1.4.0-dev.20240710
-```
-
-To make sure everything works, make sure you don't have a local version of Tact linked or globally installed:
-
-```shell
-cd /local/path/to/tact/repo
-yarn unlink # or something like that for NPM
-
-npm uninstall -g @tact-lang/compiler
 ```
 
 ## VS Code
