@@ -1,4 +1,4 @@
-## `next` versions of Tact with Blueprint
+## Dev versions of Tact with Blueprint
 
 Dev versions of Tact are published with the `next` tag on npm.
 
