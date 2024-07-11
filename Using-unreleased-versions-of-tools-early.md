@@ -36,7 +36,7 @@ yarn info @tact-lang/compiler --json | jq '.data."dist-tags".next'
 
 #### Using yarn link
 
-1. Locally clone the tact repository
+1. Locally clone this (Tact compiler) repository somewhere convenient
 2. Run `yarn clean && yarn gen && yarn build`
 3. Run `yarn link`, to make Yarn linkage available
 4. Go into your Blueprint project folder ([how-to create one](https://docs.tact-lang.org/#start-2)) and run `yarn link @tact-lang/compiler`
