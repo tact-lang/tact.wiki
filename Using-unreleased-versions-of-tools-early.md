@@ -15,6 +15,8 @@ We provide instructions for `npm` and `yarn` below. The instructions are in the 
 
 ### `yarn` package manager
 
+#### Using resolutions
+
 ```shell
 yarn create ton -y -- TestTactFromNext --type tact-empty --contractName Test
 cd TestTactFromNext
@@ -31,6 +33,17 @@ To learn the current `next` release version used in the above, i.e. `1.4.0-dev.2
 ```shell
 yarn info @tact-lang/compiler --json | jq '.data."dist-tags".next'
 ```
+
+#### Using yarn link
+
+1. Locally clone the tact repository
+2. Run `yarn clean && yarn gen && yarn build`
+3. Run `yarn link`, to make Yarn linkage available
+4. Go into your Blueprint project folder ([how-to create one](https://docs.tact-lang.org/#start-2)) and run `yarn link @tact-lang/compiler`
+
+Now, you should have your Blueprint's Tact compiler set to the one freshly built in your local tact repo. To keep getting newest updates straight from the GitHub, don't forget to do `git pull` and command from the second step above from time to time.
+
+If you wish to reset to the default compiler version specified in Blueprint's dependencies, simply run `yarn unlink @tact-lang/compiler` in your Blueprint project folder.
 
 ### `npm` package manager
 
