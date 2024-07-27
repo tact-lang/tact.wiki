@@ -1,0 +1,3 @@
+- https://github.com/ton-blockchain/ton/issues/971
+- https://github.com/ton-blockchain/ton/issues/1022
+- https://github.com/ton-blockchain/ton/issues/1056
