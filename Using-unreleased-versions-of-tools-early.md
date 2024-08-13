@@ -21,14 +21,14 @@ We provide instructions for `npm` and `yarn` below. The instructions are in the 
 yarn create ton -y -- TestTactFromNext --type tact-empty --contractName Test
 cd TestTactFromNext
 rm -rf node_modules yarn.lock
-cat <<< $(jq '. += { "resolutions": { "@tact-lang/compiler": "1.4.0-dev.20240710" } }' package.json) > package.json
+cat <<< $(jq '. += { "resolutions": { "@tact-lang/compiler": "1.4.1-dev.20240813" } }' package.json) > package.json
 yarn install
 echo 'import "@stdlib/deploy"; contract Test with Deployable { get fun foo(): Address { return newAddress(0,0) } }' > contracts/test.tact
 yarn blueprint build && yarn blueprint test
 yarn tact --version
 ```
 
-To learn the current `next` release version used in the above, i.e. `1.4.0-dev.20240710`, you can use the following shell command:
+To learn the current `next` release version used in the above, i.e. `1.4.1-dev.20240813`, you can use the following shell command:
 
 ```shell
 yarn info @tact-lang/compiler --json | jq '.data."dist-tags".next'
@@ -55,7 +55,7 @@ cat <<< $(jq '. += { "overrides": { "@ton/blueprint": { "@tact-lang/compiler": "
 npm install
 echo 'import "@stdlib/deploy"; contract Test with Deployable { get fun foo(): Address { return newAddress(0,0) } }' > contracts/test.tact
 npx blueprint build && npx blueprint test
-npx tact --version   # should output something like 1.4.0-dev.20240710
+npx tact --version   # should output something like 1.4.1-dev.20240813
 ```
 
 ## VS Code
