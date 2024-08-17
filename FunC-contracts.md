@@ -10,6 +10,7 @@ A collection of interesting FunC contracts that can be used for several purposes
 - https://github.com/tonkeeper/w5 - wallet version 5, W5 has 25% lower fees, supports gasless transactions (via third party relayers) and implements a flexible extension mechanism
 - https://github.com/Gusarich/airdrop - Scalable Airdrop System for the TON blockchain, it can be used to distribute Jettons on-chain to any number of wallets
 - https://github.com/ton-blockchain/func-contest2-solutions - TON Smart Challenge 2 Solutions
+- https://github.com/redstone-finance/redstone-oracles-monorepo/tree/main/packages/ton-connector/contracts/redstone - RedStone oracles
 
 ## Other lists
 
