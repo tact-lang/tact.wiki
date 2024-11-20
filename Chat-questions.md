@@ -4,3 +4,9 @@ No, when sending a message on the TON blockchain you can both attach the StateIn
 ***
 ### Does using ~strdump and ~dump waste gas? They don't only have an effect in sandbox?
 More likely yes than no. You can see your dump in the retracer.ton.org later, but the validator is free to send your print anywhere, even to its memory, or to /dev/null.
+
+***
+### Hi all. I'm making Jetton-wallet with modifications, I take it from https://github.com/ton-blockchain/minter-contract/. There in read.me it says, do npm install -> make changes -> npm run build. And here I get an error: `FATAL ERROR: 'func' with version >= 0.2.0 executable is not found, is it installed and in path?`
+
+
+Use the more up-to-date repository https://github.com/ton-blockchain/token-contract
