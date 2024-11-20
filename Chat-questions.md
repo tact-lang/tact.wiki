@@ -8,5 +8,7 @@ More likely yes than no. You can see your dump in the retracer.ton.org later, bu
 ***
 ### Hi all. I'm making Jetton-wallet with modifications, I take it from https://github.com/ton-blockchain/minter-contract/. There in read.me it says, do npm install -> make changes -> npm run build. And here I get an error: `FATAL ERROR: 'func' with version >= 0.2.0 executable is not found, is it installed and in path?`
 
-
 Use the more up-to-date repository https://github.com/ton-blockchain/token-contract
+
+### Could you tell me how a contract can find out that tokens have been sent to its Jetton wallet? Are there any standard ways?
+If its Jetton Wallet sends JettonNotify, it will know. If it doesn't, it is impossible to get this information onchain. (JettonWallet does not have to send notify).
