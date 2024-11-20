@@ -17,3 +17,10 @@ Use the more up-to-date repository https://github.com/ton-blockchain/token-contr
 If its Jetton Wallet sends JettonNotify, it will know. If it doesn't, it is impossible to get this information onchain. (JettonWallet does not have to send notify).
 
 ***
+### Where does the execution of get-methods take place? And where can I find the gas limit for get* methods? Because I write in Sandbox - everything works, and then, even in testnet they tell me - you are asking a bit expensive, here you are (-14) exit code.
+
+The calculations take place either on your computer locally, or on your api provider, such as tonapi (this is much more common).
+It would be nice if execution of all “standard” get-methods could fit within 200k gas. Execution of custom methods depends on what to execute through. Locally you can charge somewhere up to 20-30 million gas units through the emulator. Any more than that is quite risky. Different api offer different gaslimit. In tonapi.io, for example, 1 million.
+
+***
+
