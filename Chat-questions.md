@@ -10,5 +10,10 @@ More likely yes than no. You can see your dump in the retracer.ton.org later, bu
 
 Use the more up-to-date repository https://github.com/ton-blockchain/token-contract
 
+***
+
+
 ### Could you tell me how a contract can find out that tokens have been sent to its Jetton wallet? Are there any standard ways?
 If its Jetton Wallet sends JettonNotify, it will know. If it doesn't, it is impossible to get this information onchain. (JettonWallet does not have to send notify).
+
+***
