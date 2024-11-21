@@ -23,4 +23,7 @@ The calculations take place either on your computer locally, or on your api prov
 It would be nice if execution of all “standard” get-methods could fit within 200k gas. Execution of custom methods depends on what to execute through. Locally you can charge somewhere up to 20-30 million gas units through the emulator. Any more than that is quite risky. Different api offer different gaslimit. In tonapi.io, for example, 1 million.
 
 ***
+### Where can I find the latest version of stdlib.fc ?
+https://github.com/ton-blockchain/ton/blob/master/crypto/smartcont/stdlib.fc
 
+***
