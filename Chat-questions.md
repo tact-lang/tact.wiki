@@ -27,3 +27,6 @@ It would be nice if execution of all “standard” get-methods could fit within
 https://github.com/ton-blockchain/ton/blob/master/crypto/smartcont/stdlib.fc
 
 ***
+### Could you tell me how to skip unix_time in a test in Blueprint/Sandbox? To execute transactions at different unix times
+Just set blockchain.now to needed Unix timestamp.
+
