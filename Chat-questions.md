@@ -30,3 +30,21 @@ https://github.com/ton-blockchain/ton/blob/master/crypto/smartcont/stdlib.fc
 ### Could you tell me how to skip unix_time in a test in Blueprint/Sandbox? To execute transactions at different unix times
 Just set blockchain.now to needed Unix timestamp.
 
+***
+### Hi. My contract receives a message and sends exactly the same, I want to calculate how much it will consume forward gas, but to calculate not on its own, but based on
+int fwd_fee = cs~load_coins();
+from the incoming message.
+
+What is the correct answer?
+1. it is exactly fwd_fee
+2. it's get_original_fwd_fee from fwd_fee
+3. you need to play with get_forward_fee / get_simple_forward_fee somehow.
+
+Or if someone can explain on fingers why and what is the difference between get_original_fwd_fee, get_forward_fee and get_simple_forward_fee - I would appreciate it
+###
+if the message is identical to the one that came in, its fwd_fee will be identical to original_fwd_fee .
+
+original_fwd_fee - to find out how much the message you just received paid for
+get_forward_fee - find out how much a message consisting of X bits and Y cells will cost (not counting the root cell, more on that next)
+
+get_simple_forward_forward_fee - same as the previous one, but without lump_price - the minimum price for sending a message. This price also covers the root cell fee
