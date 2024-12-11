@@ -13,6 +13,7 @@ A collection of interesting FunC contracts that can be used for several purposes
 - https://github.com/redstone-finance/redstone-oracles-monorepo/tree/main/packages/ton-connector/contracts/redstone - RedStone oracles
 - https://github.com/tonwhales/nominators-dao
 - https://github.com/ProgramCrafter/ecvrf-verified-randomness
+- EVAA protocol: https://github.com/evaafi/contracts
 
 ## Other lists
 
