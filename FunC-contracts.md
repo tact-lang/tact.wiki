@@ -15,6 +15,10 @@ A collection of interesting FunC contracts that can be used for several purposes
 - https://github.com/ProgramCrafter/ecvrf-verified-randomness - A contract to check ECVRF proofs and decode provably fair random numbers. Random numbers embedded in TON Blockchain can be manipulated by validators, ECVRF cannot - it can be useful for onchain lotteries, NFT revealing and so on
 - EVAA protocol: https://github.com/evaafi/contracts
 
+## FunC contests
+
+- https://github.com/ton-blockchain/func-contest1
+
 ## Other lists
 
 - https://docs.ton.org/develop/smart-contracts/examples
