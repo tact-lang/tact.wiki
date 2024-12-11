@@ -12,6 +12,7 @@ A collection of interesting FunC contracts that can be used for several purposes
 - https://github.com/ton-blockchain/func-contest2-solutions - TON Smart Challenge 2 Solutions
 - https://github.com/redstone-finance/redstone-oracles-monorepo/tree/main/packages/ton-connector/contracts/redstone - RedStone oracles
 - https://github.com/tonwhales/nominators-dao
+- https://github.com/ProgramCrafter/ecvrf-verified-randomness
 
 ## Other lists
 
