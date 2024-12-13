@@ -2,6 +2,7 @@ A collection of interesting FunC contracts that can be used for several purposes
 
 - https://github.com/ton-blockchain/token-contract - Fungible, Non-Fungible, Semi-Fungible Tokens Smart Contracts
 - https://github.com/ton-blockchain/stablecoin-contract - Sample code for centralised stablecoin jetton. TEP-74 and TEP-89 compatible
+- https://github.com/OpenBuilders/notcoin-contract
 - https://github.com/ston-fi/funcbox - a collection of FunC snippets and utilities by STON.fi
 - https://github.com/ton-blockchain/governance-contract
 - https://github.com/ton-blockchain/highload-wallet-contract-v3
