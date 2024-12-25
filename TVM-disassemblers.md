@@ -7,7 +7,7 @@ See https://github.com/disintar/tonpy/blob/main/src/tonpy/tests/test_disasm.py#L
 pip install tonpy
 ```
 
-## `"Disasm.fif"`
+## [`"Disasm.fif"`](https://github.com/ton-blockchain/ton/blob/master/crypto/fift/lib/Disasm.fif)
 
 ```shell
 alias docker-run='docker run --rm -i -v $(pwd):/src -w /src'
