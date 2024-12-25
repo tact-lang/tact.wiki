@@ -1,0 +1,22 @@
+## `tonpy`
+
+See https://github.com/disintar/tonpy/blob/main/src/tonpy/tests/test_disasm.py#L535.
+
+
+```shell
+pip install tonpy
+```
+
+## `"Disasm.fif"`
+
+```shell
+alias docker-run='docker run --rm -i -v $(pwd):/src -w /src'
+alias tvm-action='docker-run ghcr.io/ever-guild/tvm-action'
+alias fift='tvm-action fift'
+
+echo '"Disasm.fif" include "App.boc" file>B B>boc <s disasm cr' | fift | grep -v 'ok' > App.fif
+```
+
+## https://github.com/scaleton-labs/tvm-disassembler
+
+Can be used from TypeScript, no CLI at the time of writing.
