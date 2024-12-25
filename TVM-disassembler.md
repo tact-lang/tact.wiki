@@ -20,3 +20,7 @@ echo '"Disasm.fif" include "App.boc" file>B B>boc <s disasm cr' | fift | grep -v
 ## https://github.com/scaleton-labs/tvm-disassembler
 
 Can be used from TypeScript, no CLI at the time of writing.
+
+## TVM disassembler derived from `tvm-spec`
+
+https://github.com/hacker-volodya/tvm-spec-example
