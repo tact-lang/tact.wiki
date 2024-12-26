@@ -1,3 +1,9 @@
+## `unboc`
+
+```shell
+npx -p github:tact-lang/tact unboc path/to/file.boc
+```
+
 ## `tonpy`
 
 See https://github.com/disintar/tonpy/blob/main/src/tonpy/tests/test_disasm.py#L535.
