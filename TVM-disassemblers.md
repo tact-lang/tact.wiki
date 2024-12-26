@@ -1,5 +1,7 @@
 ## `unboc`
 
+You can run it without installing it globally:
+
 ```shell
 npx -p github:tact-lang/tact unboc path/to/file.boc
 ```
