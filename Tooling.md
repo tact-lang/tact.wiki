@@ -5,3 +5,7 @@
 ## Shards
 
 - https://github.com/Trinketer22/turbo-wallet
+
+## SDKs
+
+- https://github.com/ton-community/assets-sdk
