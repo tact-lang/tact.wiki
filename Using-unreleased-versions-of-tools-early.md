@@ -26,9 +26,7 @@ yarn build:fast # compiler
 yarn link # to prepare the compiler for use in projects
 ```
 
-### Linking in projects
-
-### tact-template
+### Linking in `tact-template`
 
 The linking approach works best with [tact-template](https://github.com/tact-lang/tact-template), because template uses the same package manager.
 
@@ -45,7 +43,7 @@ And that's it — now it'll use the Tact from its [cloned repository](#first-tim
 
 To upgrade the Tact compiler from time to time, see: [Compiler upgrades](#compiler-upgrades).
 
-### Blueprint
+### Linking in Blueprint
 
 It's better to create the project with Yarn v1, otherwise the linking approach might not work due to various limitations of `corepack`.
 
