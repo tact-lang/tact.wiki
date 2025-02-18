@@ -13,7 +13,7 @@ See the following subsections to start using Tact in your projects directly from
 > Tact compiler uses package manager Yarn, to enable and install it run: `corepack enable yarn`.
 > Check installation with `yarn -v` — if it shows the version number, then everything's ready.
 
-If it's your first time working with Tact from its GitHub repository, run the following command in the terminal. Just once:
+If it's your first time working with Tact from its GitHub repository, run the following commands in the terminal. Just once:
 
 ```shell
 # Cloning the Tact compiler repository somewhere convenient
@@ -32,7 +32,7 @@ The linking approach works best with [tact-template](https://github.com/tact-lan
 
 If not already, clone the template manually or [via the GitHub interface itself](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
 
-Then, assuming you've made all the steps in the [first time setup](#first-time-setup), run the following in the terminal. Just once:
+Then, assuming you've made all the steps in the [first time setup](#first-time-setup), run the following commands in the terminal. Just once:
 
 ```shell
 cd /local/path/to/cloned/tact/template
@@ -54,7 +54,7 @@ To create a new empty Blueprint project with Tact, run:
 yarn create ton your-folder-name --type tact-empty --contractName BlankContract
 ```
 
-Then, assuming you've made all the steps in the [first time setup](#first-time-setup), run the following in the terminal. Just once:
+Then, assuming you've made all the steps in the [first time setup](#first-time-setup), run the following commands in the terminal. Just once:
 
 ```shell
 yarn link @tact-lang/compiler
