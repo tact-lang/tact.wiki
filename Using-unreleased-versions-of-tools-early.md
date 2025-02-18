@@ -106,14 +106,14 @@ tact --help # tact compiler
 
 ## Tact language server, related extensions and plugins
 
-> [!TIP]
-> [GitHub Repository](https://github.com/tact-lang/tact-language-server)
-
 Extensions for VS Code and VSCode-based editors like VSCodium are frequently updated and released:
 * [VSCode marketplace](https://marketplace.visualstudio.com/items?itemName=tonstudio.vscode-tact)
 * [Open VSX Registry](https://open-vsx.org/extension/tonstudio/vscode-tact)
 
 To get even more recent updates, or to set it up for other editors like (Neo)Vim, Sublime Text, Helix, and others, see the [installation steps here](https://github.com/tact-lang/tact-language-server#installation). They use the nightly releases in the GitHub's repo of the Tact language server.
+
+> [!TIP]
+> GitHub repository: [Tact language server](https://github.com/tact-lang/tact-language-server)
 
 ## Published dev versions of Tact with Blueprint
 
