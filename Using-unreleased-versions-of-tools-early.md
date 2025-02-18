@@ -107,6 +107,7 @@ tact --help # tact compiler
 ## Tact language server, related extensions and plugins
 
 > [!TIP]
+> :rocket:
 
 Extensions for VS Code and VSCode-based editors like VSCodium are frequently updated and released:
 * [VSCode marketplace](https://marketplace.visualstudio.com/items?itemName=tonstudio.vscode-tact)
