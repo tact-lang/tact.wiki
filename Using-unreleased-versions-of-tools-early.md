@@ -28,16 +28,13 @@ yarn link # to prepare the compiler for use in projects
 
 ### Linking in projects
 
-> [!IMPORTANT]
-> For this part to work you need to make sure all the steps in the [first time setup](#first-time-setup) are made.
-
 ### tact-template
 
 The linking approach works best with [tact-template](https://github.com/tact-lang/tact-template), because template uses the same package manager.
 
 If not already, clone the template manually or [via the GitHub interface itself](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
 
-Then, run the following in the terminal just once:
+Then, assuming you've made all the steps in the [first time setup](#first-time-setup), run the following in the terminal. Just once:
 
 ```shell
 cd /local/path/to/cloned/tact/template
@@ -59,7 +56,7 @@ To create a new empty Blueprint project with Tact, run:
 yarn create ton your-folder-name --type tact-empty --contractName BlankContract
 ```
 
-Then, assuming you've made all the steps in the [first time setup](#first-time-setup), simply run:
+Then, assuming you've made all the steps in the [first time setup](#first-time-setup), run the following in the terminal. Just once:
 
 ```shell
 yarn link @tact-lang/compiler
