@@ -31,6 +31,8 @@ yarn link # to prepare the compiler for use in projects
 > [!IMPORTANT]
 > For this part to work you need to make sure all the steps in the [first time setup](#first-time-setup) are made.
 
+### tact-template
+
 The linking approach works best with [tact-template](https://github.com/tact-lang/tact-template), because template uses the same package manager.
 
 If not already, clone the template manually or [via the GitHub interface itself](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
@@ -45,6 +47,25 @@ yarn link @tact-lang/compiler
 And that's it — now it'll use the Tact from its [cloned repository](#first-time-setup) and not from the public NPM registry.
 
 To upgrade the Tact compiler from time to time, see: [Compiler upgrades](#compiler-upgrades).
+
+### Blueprint
+
+It's better to create the project with Yarn v1, otherwise the linking approach might not work due to various limitations of `corepack`.
+
+To create a new empty Blueprint project with Tact, run:
+
+```shell
+# Will create the `your-folder-name` folder with an empty Tact project named BlankContract
+yarn create ton your-folder-name --type tact-empty --contractName BlankContract
+```
+
+Then, assuming you've made all the steps in the [first time setup](#first-time-setup), simply run:
+
+```shell
+yarn link @tact-lang/compiler
+```
+
+And that's it — now it'll use the Tact from its [cloned repository](#first-time-setup) and not from the public NPM registry.
 
 ### Compiler upgrades
 
@@ -85,8 +106,11 @@ tact --help # tact compiler
 
 ## Tact language server, related extensions and plugins
 
-Extensions for VS Code and VSCode-based editors like VSCodium are frequently updated on their marketplaces:
+> [!TIP]
+
+Extensions for VS Code and VSCode-based editors like VSCodium are frequently updated and released:
 * [VSCode marketplace](https://marketplace.visualstudio.com/items?itemName=tonstudio.vscode-tact)
+* [Open VSX Registry](https://open-vsx.org/extension/tonstudio/vscode-tact)
 
 To get even more recent updates, or to set it up for other editors like (Neo)Vim, Sublime Text, Helix, and others, see the [installation steps here](https://github.com/tact-lang/tact-language-server#installation). They use the nightly releases in the GitHub's repo of the Tact language server.
 
@@ -99,44 +123,17 @@ If you still wish to proceed, let's make sure everything works and remove the li
 ```shell
 cd /local/path/to/tact/repo
 yarn unlink # npm command is very similar, just replace yarn with npm
-
 npm uninstall -g @tact-lang/compiler
 ```
 
-We provide instructions for `npm` and `yarn` below. The instructions are in the form of shell scripts, so you can copy-paste the steps and reproduce those in your setting.
-
-Note that those are incompatible, because the ways of overriding dependencies for the two package managers are different — `npm` supports using tags like `next` for specifying overrides, but `yarn` does not.
-
-### `yarn` package manager
-
-To learn the current `next` release version, i.e. `1.5.4-dev.20240813`, use the following shell command:
+Then, simply override the dependency in your Blueprint project as such:
 
 ```shell
+# To print the actual version behind the `next` tag
 yarn info @tact-lang/compiler --json | jq '.data."dist-tags".next'
+
+# Now, let's use that version
+yarn add @tact-lang/compiler@replaceMeWithOutputVersionOfThePreviousCommand
 ```
 
-Now, proceed with the following instructions and substitute the `1.5.4-dev.20240813` with the version obtained via the previous command:
-
-```shell
-yarn create ton -y -- TestTactFromNext --type tact-empty --contractName Test
-cd TestTactFromNext
-rm -rf node_modules yarn.lock
-cat <<< $(jq '. += { "resolutions": { "@tact-lang/compiler": "1.5.4-dev.20240813" } }' package.json) > package.json
-yarn install
-echo 'import "@stdlib/deploy"; contract Test with Deployable { get fun foo(): Address { return newAddress(0,0) } }' > contracts/test.tact
-yarn blueprint build && yarn blueprint test
-yarn tact --version
-```
-
-### `npm` package manager
-
-```shell
-npm create ton -y -- TestTactFromNext --type tact-empty --contractName Test
-cd TestTactFromNext
-rm -rf node_modules package-lock.json
-cat <<< $(jq '. += { "overrides": { "@ton/blueprint": { "@tact-lang/compiler": "next" } } }' package.json) > package.json
-npm install
-echo 'import "@stdlib/deploy"; contract Test with Deployable { get fun foo(): Address { return newAddress(0,0) } }' > contracts/test.tact
-npx blueprint build && npx blueprint test
-npx tact --version   # should output something like 1.4.1-dev.20240813
-```
+The commands for `npm` and other package managers would be very similar. Refer to the documentation of the package manager of your choice for more info.
