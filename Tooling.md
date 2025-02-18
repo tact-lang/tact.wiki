@@ -4,7 +4,7 @@
 
 ## Shards
 
-- https://github.com/Trinketer22/turbo-wallet
+- https://github.com/Trinketer22/turbo-wallet: Library for sharded contracts creation
 
 ## SDKs
 
