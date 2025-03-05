@@ -1,6 +1,6 @@
 A collection of interesting FunC contracts that can be used for several purposes: to port to Tact, to use for testing tooling, such as static analyzers, formatters, language servers, etc.
 
-- https://gist.github.com/NickNekilov/572c83fed7b9e8f91494a28abb3474be
+- [NickNekilov](https://gist.github.com/NickNekilov)/[account_state_verifier.fc](https://gist.github.com/NickNekilov/572c83fed7b9e8f91494a28abb3474be)
 - https://github.com/ton-blockchain/token-contract - Fungible, Non-Fungible, Semi-Fungible Tokens Smart Contracts
 - https://github.com/ton-blockchain/stablecoin-contract - Sample code for centralised stablecoin jetton. TEP-74 and TEP-89 compatible
 - https://github.com/OpenBuilders/notcoin-contract
