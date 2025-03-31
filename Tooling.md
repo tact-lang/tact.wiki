@@ -9,3 +9,7 @@
 ## SDKs
 
 - https://github.com/ton-community/assets-sdk
+
+## Wallet apps
+
+- https://github.com/TonDevWallet/TonDevWallet
