@@ -13,3 +13,19 @@
 ## Wallet apps
 
 - https://github.com/TonDevWallet/TonDevWallet
+
+## Blockchain emulation
+
+### Sandbox
+
+Repo: https://github.com/ton-org/sandbox
+
+Limitations:
+- Does not emulate blocks.
+
+### MyLocalTon
+
+Repo: https://github.com/neodix42/MyLocalTon
+
+Limitations:
+- More complete emulator compared to [Sandbox](#sandbox), but consumes lots of computational resources.
