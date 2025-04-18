@@ -73,7 +73,7 @@ Can be used from TypeScript, no CLI at the time of writing.
 
 https://github.com/hacker-volodya/tvm-spec-example
 
-### A sub-project of `ton4j`
+### Subproject of `ton4j`
 
 https://github.com/neodix42/ton4j/tree/main/disassembler
 
