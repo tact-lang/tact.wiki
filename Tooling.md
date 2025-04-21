@@ -22,6 +22,8 @@
 - https://github.com/neodix42/MyLocalTon
   - Limitations: More complete emulator compared to Sandbox, but consumes lots of computational resources.
 
+- https://github.com/ton-community/ton-contract-executor
+
 ## Transaction tracing
 
 ### Local transaction tracing
