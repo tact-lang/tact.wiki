@@ -85,3 +85,7 @@ The `ton4j` is the project TON Core reference regarding unified tests for all TO
 ### https://github.com/espritoxyz/ton-disassembler
 
 Kotlin.
+
+## Code analysis
+
+- [TON Graph](https://marketplace.visualstudio.com/items?itemName=PositiveWeb3.ton-graph): A Visual Studio Code extension for visualizing function call graphs in TON smart contracts
