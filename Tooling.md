@@ -32,7 +32,8 @@
 
 ### On-chain transaction tracing
 
-- https://retracer.ton.org/
+- https://txtracer.ton.org
+- https://retracer.ton.org
 
 ## TVM disassemblers
 
