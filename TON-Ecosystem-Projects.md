@@ -8,10 +8,10 @@ This list contains some projects with their primary implementation language (if 
 - https://gaspump.tg/ (Tact)
 - https://kton.io
 - https://tonyield.app
-- https://t.me/BeetrootFiBot
+- https://t.me/BeetrootFiBot (FunC)
 - https://linktr.ee/orbiton_fi
-- https://t.me/ton_hedge_bot
-- https://rainbow.ag/
+- https://t.me/ton_hedge_bot (FunC)
+- https://rainbow.ag/ (No onchain-logic)
 - https://www.thefiva.com
 - https://app.syde.fi (partially in Tact)
 - https://t.me/settleton_bot/start?startapp
