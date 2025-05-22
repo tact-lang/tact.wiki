@@ -15,8 +15,8 @@ This list contains some projects with their primary implementation language (if 
 - https://www.thefiva.com
 - https://app.syde.fi (partially in Tact)
 - https://t.me/settleton_bot/start?startapp
-- @JVaultBot
-- https://aquaprotocol.xyz/ru
+- @JVaultBot (FunC)
+- https://aquaprotocol.xyz/ru (FunC)
 - https://cephei.fi (FunC)
 - https://x.com/tonhedge?s=11
 - https://daolama.co
