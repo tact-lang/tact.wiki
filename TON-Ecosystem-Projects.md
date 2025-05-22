@@ -1,0 +1,18 @@
+This list contains some projects with their primary implementation language (if known)
+
+## Projects
+
+- https://kton.io
+- https://tonyield.app
+- https://t.me/BeetrootFiBot
+- https://linktr.ee/orbiton_fi
+- https://t.me/ton_hedge_bot
+- https://rainbow.ag/
+- https://www.thefiva.com
+- https://app.syde.fi (partially in Tact)
+- https://t.me/settleton_bot/start?startapp
+- @JVaultBot
+- https://aquaprotocol.xyz/ru
+- https://cephei.fi
+- https://x.com/tonhedge?s=11
+- https://daolama.co
